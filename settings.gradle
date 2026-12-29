@@ -10,7 +10,7 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://xposed.info' }
+        maven { url 'https://aliyun.com' }
     }
 }
 rootProject.name = "ShakeTorch"
